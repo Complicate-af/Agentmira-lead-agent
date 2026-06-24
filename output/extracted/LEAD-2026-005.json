@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-005",
+    "budget_min": null,
+    "budget_max": 950000,
+    "budget_flexible": true,
+    "beds_min": null,
+    "baths_min": null,
+    "locations": ["1820 Bay Road"],
+    "must_haves": [],
+    "nice_to_haves": [],
+    "timeline": null,
+    "buyer_type": null,
+    "flags": ["out_of_scope"],
+    "notes": "Buyer has identified a specific property and is seeking negotiation guidance rather than property recommendations."
+}

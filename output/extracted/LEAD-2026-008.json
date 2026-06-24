@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-008",
+    "budget_min": 1200000,
+    "budget_max": 1400000,
+    "budget_flexible": true,
+    "beds_min": 4,
+    "baths_min": null,
+    "locations": ["Coconut Grove", "Coral Gables"],
+    "must_haves": ["pool", "dedicated home office", "good schools"],
+    "nice_to_haves": [],
+    "timeline": null,
+    "buyer_type": "family",
+    "flags": [],
+    "notes": null
+}

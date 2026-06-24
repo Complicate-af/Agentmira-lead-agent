@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-009",
+    "budget_min": null,
+    "budget_max": 750000,
+    "budget_flexible": false,
+    "beds_min": 2,
+    "baths_min": null,
+    "locations": ["Brickell"],
+    "must_haves": ["2-3 bedrooms", "at least 2 parking spots"],
+    "nice_to_haves": [],
+    "timeline": null,
+    "buyer_type": "cash",
+    "flags": [],
+    "notes": null
+}

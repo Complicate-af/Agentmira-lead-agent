@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-002",
+    "budget_min": 2000000,
+    "budget_max": 2300000,
+    "budget_flexible": true,
+    "beds_min": 4,
+    "baths_min": null,
+    "locations": ["Coral Gables", "Pinecrest"],
+    "must_haves": ["pool"],
+    "nice_to_haves": [],
+    "timeline": "flexible",
+    "buyer_type": "family",
+    "flags": [],
+    "notes": null
+}

@@ -1,0 +1,29 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A15140967",
+            "match_reason": "This condo meets the buyer's criteria of 2-3 bedrooms, is within the budget of $750,000, and has features such as concierge, bay view, and gym."
+        },
+        {
+            "mls_number": "A31139813",
+            "match_reason": "This townhouse meets the buyer's criteria of 2-3 bedrooms, is within the budget of $750,000, and has features such as bay view, gym, and garden."
+        },
+        {
+            "mls_number": "A59370777",
+            "match_reason": "This villa meets the buyer's criteria of 2-3 bedrooms, is within the budget of $750,000, and has features such as waterfront, balcony, and wine cellar."
+        },
+        {
+            "mls_number": "A45847919",
+            "match_reason": "This condo meets the buyer's criteria of 2-3 bedrooms, is close to the budget of $750,000, and has features such as pool, modern kitchen, and garage."
+        },
+        {
+            "mls_number": "A94112495",
+            "match_reason": "This multi-family property is within the budget of $750,000 and has features such as rooftop, terrace, and wine cellar, but has more bedrooms than the buyer's criteria."
+        }
+    ],
+    "realtor_notes": [
+        "The buyer's budget and preference for 2-3 bedrooms were the primary considerations in selecting these properties.",
+        "Properties with additional features such as bay view, gym, and waterfront were given higher priority.",
+        "The buyer may want to consider properties that are slightly above their budget, such as A45847919, if they are willing to negotiate or compromise on other features."
+    ]
+}

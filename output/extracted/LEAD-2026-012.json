@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-012",
+    "budget_min": 500000,
+    "budget_max": 900000,
+    "budget_flexible": false,
+    "beds_min": null,
+    "baths_min": null,
+    "locations": ["Miami-Dade"],
+    "must_haves": ["cash-flowing", "rental"],
+    "nice_to_haves": ["multi-family", "condos", "needs work"],
+    "timeline": "6 months",
+    "buyer_type": "investor",
+    "flags": [],
+    "notes": "looking to close on 2-3 properties"
+}

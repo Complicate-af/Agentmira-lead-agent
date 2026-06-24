@@ -1,0 +1,29 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A80257585",
+            "match_reason": "This property is a condo located in Wynwood, which matches the buyer's location preference. It is also pet-friendly, which is a must-have feature for the buyer. The price is slightly above the budget, but it's the closest match among all properties."
+        },
+        {
+            "mls_number": "A56000822",
+            "match_reason": "This townhouse is located in Wynwood and is pet-friendly, which matches the buyer's requirements. The price is below the budget, making it a more affordable option."
+        },
+        {
+            "mls_number": "A12603206",
+            "match_reason": "This townhouse is located in Wynwood and offers a boat dock and pet-friendly features, which could be attractive to the buyer. However, the price is above the budget, so it's a less ideal option."
+        },
+        {
+            "mls_number": "A75874779",
+            "match_reason": "This condo is located in Wynwood and has a higher price than the previous options, but it offers waterfront and pool features that might be appealing to the buyer. However, it's above the budget and lacks some of the must-have features."
+        },
+        {
+            "mls_number": "A95672999",
+            "match_reason": "This townhouse is located in Wynwood and has a higher price than the budget, but it offers concierge and solar panels features that might be attractive to the buyer. However, it's above the budget and lacks some of the must-have features."
+        }
+    ],
+    "realtor_notes": [
+        "The buyer's budget is a significant constraint, and most properties in Wynwood exceed the budget of $400,000.",
+        "The buyer's preference for a pet-friendly property limits the options, but there are a few properties that meet this requirement.",
+        "The buyer may need to consider adjusting their budget or compromising on some features to find a suitable property in Wynwood."
+    ]
+}

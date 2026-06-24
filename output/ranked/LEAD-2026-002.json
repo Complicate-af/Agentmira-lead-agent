@@ -1,0 +1,21 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A80610004",
+            "match_reason": "This property is located in Coral Gables, has 4 bedrooms, and features a pool, which is a must-have for the buyer. The price is below the budget, but the buyer has indicated that their budget is flexible."
+        },
+        {
+            "mls_number": "A35281262",
+            "match_reason": "This property is located in Coral Gables, has 4 bedrooms, and is within the buyer's budget. Although it does not have a pool, the buyer's budget flexibility and the property's other features make it a strong candidate."
+        },
+        {
+            "mls_number": "A65878146",
+            "match_reason": "This property is located in Pinecrest, has 4 bedrooms, and is close to the buyer's budget. While it does not have a pool, its other features and the buyer's flexibility make it a viable option."
+        }
+    ],
+    "realtor_notes": [
+        "The buyer's budget flexibility is key in this search, as none of the properties exactly match their initial budget.",
+        "The lack of properties with pools in the desired locations and budget range is a challenge, but the ranked properties offer other desirable features.",
+        "It's recommended to discuss the ranked properties with the buyer and determine which one best fits their needs and priorities."
+    ]
+}

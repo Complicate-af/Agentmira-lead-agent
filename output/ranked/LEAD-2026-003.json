@@ -1,0 +1,30 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A97219599",
+            "match_reason": "Meets minimum bedroom requirement, has pool and is located in Brickell, within the buyer's budget"
+        },
+        {
+            "mls_number": "A75313057",
+            "match_reason": "Meets minimum bedroom requirement, has pool and is located in Brickell, but exceeds budget"
+        },
+        {
+            "mls_number": "A27558317",
+            "match_reason": "Meets minimum bedroom requirement, has ocean view and is located in Brickell, but exceeds budget"
+        },
+        {
+            "mls_number": "A90115852",
+            "match_reason": "Meets minimum bedroom requirement and is located in Downtown Miami, but lacks ocean view and exceeds budget"
+        },
+        {
+            "mls_number": "A71410640",
+            "match_reason": "Meets minimum bedroom requirement, is located in Downtown Miami and has a lower price, but lacks ocean view and pool"
+        }
+    ],
+    "realtor_notes": [
+        "The buyer's budget is a major constraint, and most properties exceed it. However, A97219599 is a good fit considering the requirements.",
+        "Properties A75313057 and A27558317 are good matches but exceed the budget. They could be considered if the buyer is willing to stretch their budget.",
+        "Property A90115852 lacks ocean view but meets other requirements. It could be a backup option if other properties are not available.",
+        "Property A71410640 has a lower price but lacks ocean view and pool. It could be a budget-friendly option if the buyer is willing to compromise on some features."
+    ]
+}

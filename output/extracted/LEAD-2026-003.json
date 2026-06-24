@@ -1,0 +1,15 @@
+{
+    "lead_id": "LEAD-2026-003",
+    "budget_min": null,
+    "budget_max": 250000,
+    "budget_flexible": false,
+    "beds_min": 4,
+    "baths_min": null,
+    "locations": ["Downtown Miami", "Brickell"],
+    "must_haves": ["pool", "ocean view"],
+    "nice_to_haves": [],
+    "timeline": "this week",
+    "buyer_type": null,
+    "flags": [],
+    "notes": null
+}

@@ -1,0 +1,25 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A80610004",
+            "match_reason": "This property is located in Coral Gables, has 4 bedrooms, a dedicated home office, a pool, and is within the budget range. It meets all the must-have criteria and is a good fit for a family."
+        },
+        {
+            "mls_number": "A49483865",
+            "match_reason": "This property is located in Coconut Grove, has 8 bedrooms, a pool, and is within the budget range. Although it has more bedrooms than required, it meets the must-have criteria and has additional features like a gated community and private beach access."
+        },
+        {
+            "mls_number": "A79158328",
+            "match_reason": "This property is located in Coconut Grove, has 4 bedrooms, and is close to the budget range. It has a waterfront view, a boat dock, and is in a gated community, making it a desirable option for a family."
+        },
+        {
+            "mls_number": "A56189726",
+            "match_reason": "This property is located in Coral Gables, has 4 bedrooms, and is within the budget range. Although it doesn't have all the must-have features, it has a pet-friendly environment, solar panels, and a terrace, making it a good alternative option."
+        }
+    ],
+    "realtor_notes": [
+        "The buyer's budget is flexible, but properties above $1.4 million may not be considered.",
+        "The buyer prioritizes a dedicated home office, a pool, and good schools, so properties that meet these criteria will be given higher priority.",
+        "Coconut Grove and Coral Gables are the preferred locations, but properties in other nearby neighborhoods may be considered if they meet all the other criteria."
+    ]
+}

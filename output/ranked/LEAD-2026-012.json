@@ -1,0 +1,30 @@
+{
+    "ranked_properties": [
+        {
+            "mls_number": "A71410640",
+            "match_reason": "This multi-family property in Downtown Miami fits the buyer's budget and meets the 'cash-flowing' and 'rental' must-haves. Its features, such as stainless steel appliances and a tennis court, also align with the buyer's nice-to-haves."
+        },
+        {
+            "mls_number": "A74819756",
+            "match_reason": "This condo in Downtown Miami is within the buyer's budget and offers desirable features like a walk-in closet, boat dock, and granite countertops. Its location and property type also fit the buyer's criteria."
+        },
+        {
+            "mls_number": "A28058430",
+            "match_reason": "This condo in Downtown Miami meets the buyer's budget and offers luxurious features like a gym, rooftop, and concierge. Its location and property type also align with the buyer's preferences."
+        },
+        {
+            "mls_number": "A72234675",
+            "match_reason": "This condo in South Beach is within the buyer's budget and offers updated features like a kitchen and smart home technology. Its location and property type also fit the buyer's criteria, making it a suitable option."
+        },
+        {
+            "mls_number": "A66306997",
+            "match_reason": "This condo in North Beach is within the buyer's budget and offers desirable features like an ocean view, pool, and granite countertops. Its location and property type also align with the buyer's preferences."
+        }
+    ],
+    "realtor_notes": [
+        "The buyer is looking for cash-flowing and rental properties, so I prioritized properties with these features.",
+        "The buyer's budget is between $500,000 and $900,000, so I only considered properties within this range.",
+        "The buyer prefers properties in Miami-Dade, so I focused on properties in this location.",
+        "The buyer is an investor looking to close on 2-3 properties, so I provided a range of options that meet their criteria."
+    ]
+}
