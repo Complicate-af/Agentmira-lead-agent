@@ -79,7 +79,7 @@ if __name__ == "__main__":
 
     os.makedirs("output/extracted", exist_ok=True)
 
-    for lead in leads[0:8]:
+    for lead in leads:
         print(f"Processing {lead['lead_id']}...")
 
         file_path = f"output/extracted/{lead['lead_id']}.json"

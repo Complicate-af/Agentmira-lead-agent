@@ -134,9 +134,51 @@ def shortlist_properties(
 
     # BED FILTER
 
+        # BED FILTER
+
     beds = buyer.get(
         "beds_min"
     )
+
+    if beds:
+
+        df = df[
+            (
+                df["bedrooms"]
+                >= beds
+            )
+            |
+            (
+                df["bedrooms"]
+                .isna()
+            )
+        ]
+
+    results = []
+
+    for _, row in df.iterrows():
+
+        score = calculate_score(
+            row,
+            buyer
+        )
+
+        results.append(
+            {
+                "mls_number": row["mls_number"],
+                "address": row["address"],
+                "price": row["price"],
+                "bedrooms": row["bedrooms"],
+                "bathrooms": row["bathrooms"],
+                "sqft": row["sqft"],
+                "neighborhood": row["neighborhood"],
+                "property_type": row["property_type"],
+                "days_on_market": row["days_on_market"],
+                "features": row["features"],
+                "description": row["description"],
+                "score": score
+            }
+        )
 
     if beds:
 
